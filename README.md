@@ -1,2 +1,7 @@
-# dr-nelio-cardoso-pages
-Site público do Dr. Nélio Cardoso no GitHub Pages. Apenas páginas, imagens e estilos de publicação.
+# Dr. Nélio Cardoso
+
+Versão estática do site institucional publicada no GitHub Pages.
+
+Site: https://viniciuscastaginejs.github.io/dr-nelio-cardoso-pages/
+
+Este repositório contém as páginas e os recursos públicos do site.

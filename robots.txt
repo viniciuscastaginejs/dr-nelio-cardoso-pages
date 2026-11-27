@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://viniciuscastaginejs.github.io/dr-nelio-cardoso-pages/sitemap.xml
